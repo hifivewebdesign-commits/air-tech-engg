@@ -1,0 +1,8 @@
+# Raw design inputs (not needed on live Cloudflare Pages deployment)
+AIR TECH ENGG-Website inputs/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

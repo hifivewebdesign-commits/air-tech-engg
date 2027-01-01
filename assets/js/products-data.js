@@ -356,8 +356,8 @@ window.AIRTECH_PRODUCTS = [
   {
     id: 'rice-husk-conveyor',
     name: 'Rice Husk Blower Conveyor',
-    group: 'air-movement',
-    groupLabel: '01 Industrial Air Movement',
+    group: 'pneumatic-conveying',
+    groupLabel: '04 Pneumatic Conveying',
     image: 'assets/images/products/rice-husk-conveyor.png',
     brochureImage: 'assets/images/catalogues/rice-husk-conveyor.png',
     shortDesc: 'Diesel engine driven centrifugal blower conveyor delivering 600 kg/hr conveying capacity up to 50 feet for rice mills and boilers.',

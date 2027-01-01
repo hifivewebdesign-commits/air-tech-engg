@@ -38,7 +38,7 @@ window.AIRTECH_PRODUCTS = [
       { label: 'Supply Coverage', value: 'Pan-India Supply from Coimbatore' },
       { label: 'Performance Figures', value: 'Custom-sized per CFM / static pressure requirement — contact for datasheet' }
     ],
-    related: ['axial-flow-fans', 'industrial-dust-collectors', 'wet-scrubbers']
+    related: ['axial-flow-fans', 'industrial-dust-collectors', 'ring-blowers']
   },
   {
     id: 'axial-flow-fans',
@@ -182,40 +182,7 @@ window.AIRTECH_PRODUCTS = [
       { label: 'Integration', value: 'Blower-Integrated with Custom Ducting' },
       { label: 'Sizing', value: 'Engineered per dust load, hood count & CFM requirement' }
     ],
-    related: ['wet-scrubbers', 'welding-fume-extractors', 'centrifugal-blowers']
-  },
-  {
-    id: 'wet-scrubbers',
-    name: 'Wet Scrubbers',
-    group: 'pollution-control',
-    groupLabel: '02 Air Pollution Control',
-    image: 'assets/images/products/wet-scrubber.jpg',
-    shortDesc: 'Industrial smoke, dust, and gas cleaning systems engineered for chemical plants, foundries, and process exhaust.',
-    overview: 'AIR TECH ENGG Wet Scrubbers remove hazardous fumes, acidic gases, smoke, and fine dust from industrial exhaust streams using liquid scrubbing technology.',
-    principle: 'Contaminated exhaust gas passes through a scrubbing chamber where recirculated water or neutralizing solution contacts the airstream, trapping particulates and absorbing soluble gases.',
-    features: [
-      'Complete system: scrubber unit, blower, ducting & water circulation',
-      'Reliable smoke, dust-laden, and chemical fume control',
-      'Corrosion-resistant construction options',
-      'Custom-engineered to emission and process needs'
-    ],
-    applications: [
-      'Chemical & pharmaceutical industries',
-      'Foundries & metallurgical processes',
-      'Industrial smoke & dust-laden exhaust',
-      'Process exhaust in general manufacturing'
-    ],
-    options: [
-      'Packed bed / venturi / spray tower configurations',
-      'Matched centrifugal blower & ducting',
-      'Water recirculation pump & supporting components'
-    ],
-    specs: [
-      { label: 'System Scope', value: 'Scrubber Unit + Blower + Ducting + Water Circulation' },
-      { label: 'Target Pollutants', value: 'Smoke, Dust, Acidic & Process Gases' },
-      { label: 'Sizing', value: 'Custom-engineered per chemical & airflow parameters' }
-    ],
-    related: ['industrial-dust-collectors', 'centrifugal-blowers', 'welding-fume-extractors']
+    related: ['welding-fume-extractors', 'centrifugal-blowers', 'ring-blowers']
   },
   {
     id: 'welding-fume-extractors',
@@ -246,15 +213,11 @@ window.AIRTECH_PRODUCTS = [
       'Optional H13 HEPA final filtration stage'
     ],
     specs: [
-      { label: 'Model', value: 'WFE – 1000' },
-      { label: 'Airflow Capacity', value: '1,000 m³/hr (≈ 590 CFM)' },
-      { label: 'Static Pressure (Fan Duty)', value: 'Up to 1,700 Pa' },
-      { label: 'Extraction Arm', value: '1 No., Ø160 mm, Length 2.5 m (Articulated)' },
-      { label: 'Motor', value: '2.2 kW, 415 V, 3 Phase, 50 Hz, IE3' },
-      { label: 'Construction & Noise', value: 'Powder-Coated MS Sheet | ≤ 75 dB(A) at 1 m' },
-      { label: 'Dimensions & Weight', value: '750 × 650 × 1,350 mm (Approx.) | ≈ 110 kg' }
+      { label: 'Construction', value: 'Heavy-Duty Fabricated (Custom Material Options)' },
+      { label: 'Supply Coverage', value: 'Pan-India Supply from Coimbatore' },
+      { label: 'Performance Figures', value: 'Custom-sized as per requirement' }
     ],
-    related: ['industrial-dust-collectors', 'wet-scrubbers', 'painting-booths']
+    related: ['industrial-dust-collectors', 'centrifugal-blowers', 'painting-booths']
   },
   {
     id: 'painting-booths',
@@ -302,7 +265,7 @@ window.AIRTECH_PRODUCTS = [
     overview: 'A complete turnkey solution for restaurants, hotels, cloud kitchens, and industrial canteens to remove smoke, grease, odour, and heat.',
     principle: 'Cooking fumes are captured by an SS baffle-filter hood, passed through an Electrostatic Precipitator (ESP) for smoke and oil mist removal, routed via leak-proof GI/SS ducting, and exhausted by a low-noise cabinet fan.',
     features: [
-      'SS 304 / SS 316 kitchen hood with baffle grease filters',
+      'SS 202 / SS 304 / SS 316 kitchen hood with baffle grease filters',
       'ESP (Electrostatic Precipitator) captures fine oil mist & smoke',
       'Leak-proof GI / SS ducting with proper airflow design',
       'High-efficiency, low-noise cabinet exhaust fan',
@@ -319,7 +282,7 @@ window.AIRTECH_PRODUCTS = [
       'Fresh air make-up systems & chimney exhaust stacks'
     ],
     specs: [
-      { label: 'Hood Material', value: 'SS 304 / SS 316 with Baffle Filters' },
+      { label: 'Hood Material', value: 'SS 202 / SS 304 / SS 316 with Baffle Filters' },
       { label: 'Air Purification', value: 'ESP (Electrostatic Precipitator) + Optional UV' },
       { label: 'Ducting & Fan', value: 'GI / SS Ducting + Low-Noise Cabinet Fan' },
       { label: 'Sizing', value: 'Customised to kitchen canopy length & cooking load' }
@@ -328,7 +291,7 @@ window.AIRTECH_PRODUCTS = [
   },
   {
     id: 'mushroom-farm-ventilation',
-    name: 'Mushroom Farm Ventilation Systems',
+    name: 'Mushroom Farm Ventilation Fans',
     group: 'ventilation-process',
     groupLabel: '03 Ventilation & Process Solutions',
     image: 'assets/images/products/mushroom-ventilation.jpg',
